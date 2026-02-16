@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import 'react-toastify/dist/ReactToastify.css';
+
+@layer base {
+  :root {
+    --background: #ffffff;
+    --foreground: #111827; 
+    --primary: #000000;    
+    --accent: #3b82f6;    
+    --card-border: rgba(0, 0, 0, 0.05);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white border border-[var(--card-border)] rounded-2xl shadow-sm transition-all duration-300 hover:shadow-md;
+  }
+  
+  .btn-primary {
+    @apply bg-[var(--primary)] text-white px-6 py-2.5 rounded-full font-medium hover:opacity-90 transition-all active:scale-95;
+  }
+}
